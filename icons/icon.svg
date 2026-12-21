@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc23d"/><stop offset="1" stop-color="#ff7a2d"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="286" r="150" fill="#ffffff" opacity=".18"/>
+  <!-- 耳朵 -->
+  <path d="M150 210 L170 96 L238 170 Z" fill="#c9702a"/>
+  <path d="M362 210 L342 96 L274 170 Z" fill="#c9702a"/>
+  <path d="M168 190 L178 128 L218 172 Z" fill="#f4b2a8"/>
+  <path d="M344 190 L334 128 L294 172 Z" fill="#f4b2a8"/>
+  <!-- 头 -->
+  <rect x="136" y="150" width="240" height="210" rx="70" fill="#d9873a"/>
+  <rect x="176" y="262" width="160" height="110" rx="50" fill="#fff1dc"/>
+  <!-- 头盔 -->
+  <path d="M146 196 Q256 104 366 196 L366 214 L146 214 Z" fill="#5b8f3a"/>
+  <rect x="140" y="206" width="232" height="18" rx="9" fill="#466f2c"/>
+  <!-- 眼睛 -->
+  <circle cx="206" cy="262" r="17" fill="#15131a"/><circle cx="306" cy="262" r="17" fill="#15131a"/>
+  <circle cx="211" cy="256" r="6" fill="#fff"/><circle cx="311" cy="256" r="6" fill="#fff"/>
+  <!-- 鼻子嘴 -->
+  <rect x="236" y="290" width="40" height="28" rx="12" fill="#15131a"/>
+  <path d="M256 318 v16 M256 334 q-18 14 -32 0 M256 334 q18 14 32 0" stroke="#15131a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- 准星 -->
+  <g stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none" opacity=".95">
+    <circle cx="398" cy="400" r="46"/>
+    <path d="M398 336 v24 M398 440 v24 M334 400 h24 M438 400 h24"/>
+  </g>
+</svg>
